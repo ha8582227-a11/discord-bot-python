@@ -1,0 +1,20 @@
+# --- CORE TRADING ---
+# MetaTrader5>=5.0.45  <-- REMOVE THIS (It breaks on Linux)
+mt5linux>=0.1.9       # <-- ADD THIS (The Fix for Render/Linux)
+
+# --- DATA PROCESSING ---
+pandas>=1.5.0
+numpy>=1.23.0
+
+# --- MACHINE LEARNING ---
+scikit-learn>=1.3.0
+
+# --- INSTITUTIONAL MATH ---
+arch>=5.3.0           # Engle's GARCH Volatility models
+scipy>=1.10.0         # O'Hara's Market Microstructure stats
+
+# --- NOTIFICATIONS & UTILS ---
+discord.py>=2.3.0
+pytz>=2023.3
+requests>=2.28.0
+python-dotenv>=1.0.0
